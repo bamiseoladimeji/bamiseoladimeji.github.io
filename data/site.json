@@ -132,7 +132,7 @@
       "category": "Social Media Design",
       "year": "2026",
       "description": "Curating Storytelling Visuals for the religious organization ",
-      "image": "assets/media/1792053739952-tppic1.webp",
+      "image": "assets/media/1797858464300-tppic-lagos-banner.webp",
       "featured": true,
       "gallery": [
         {
@@ -149,6 +149,11 @@
           "id": "gallery-1792054070310-wl1tg",
           "image": "assets/media/1792054204410-sunday-service---06th-september.webp",
           "title": "Social Media Design 3"
+        },
+        {
+          "id": "gallery-1797858484215-sotcm",
+          "image": "assets/media/1797858519323-1792053739952-tppic1.webp",
+          "title": "Social Media Design 4"
         }
       ],
       "viewMoreLabel": "View More",
