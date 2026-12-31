@@ -239,7 +239,58 @@
       "description": "A clean storytelling experience for a property and land brand.",
       "image": "assets/media/1797858301114-dreamnest-banner.webp",
       "featured": false,
-      "gallery": [],
+      "gallery": [
+        {
+          "id": "gallery-1798707041686-pd7o8",
+          "image": "",
+          "title": "Image 1"
+        },
+        {
+          "id": "gallery-1798707045408-dwui5",
+          "image": "",
+          "title": "Image 2"
+        },
+        {
+          "id": "gallery-1798707046143-m33m0",
+          "image": "",
+          "title": "Image 3"
+        },
+        {
+          "id": "gallery-1798707046686-kz5qm",
+          "image": "",
+          "title": "Image 4"
+        },
+        {
+          "id": "gallery-1798707047157-vjeo2",
+          "image": "",
+          "title": "Image 5"
+        },
+        {
+          "id": "gallery-1798707047563-at5h6",
+          "image": "",
+          "title": "Image 6"
+        },
+        {
+          "id": "gallery-1798707047953-hqy7b",
+          "image": "",
+          "title": "Image 7"
+        },
+        {
+          "id": "gallery-1798707048357-g6u5z",
+          "image": "",
+          "title": "Image 8"
+        },
+        {
+          "id": "gallery-1798707048754-7onip",
+          "image": "",
+          "title": "Image 9"
+        },
+        {
+          "id": "gallery-1798707049091-2tcg1",
+          "image": "",
+          "title": "Image 10"
+        }
+      ],
       "viewMoreLabel": "View More",
       "viewMoreUrl": "https://pin.it/59DLieltC",
       "client": "",
