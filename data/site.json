@@ -344,7 +344,58 @@
       "description": "Modern Cloud & AI for Africa.",
       "image": "assets/media/1797792527571-lahyer-banner.webp",
       "featured": false,
-      "gallery": [],
+      "gallery": [
+        {
+          "id": "gallery-1798829258815-wm1wa",
+          "image": "assets/media/1798829284464-427710.webp",
+          "title": "Social Media Campaign Design"
+        },
+        {
+          "id": "gallery-1798829259245-198aj",
+          "image": "assets/media/1798829335602-427705.webp",
+          "title": "Social Media Campaign Design"
+        },
+        {
+          "id": "gallery-1798829260046-cqo7z",
+          "image": "assets/media/1798829372388-427700.webp",
+          "title": "Social Media Campaign Design: Merry Christmas "
+        },
+        {
+          "id": "gallery-1798829260460-d756e",
+          "image": "assets/media/1798829407773-427698.webp",
+          "title": ""
+        },
+        {
+          "id": "gallery-1798829260843-mb2e0",
+          "image": "",
+          "title": "Image 5"
+        },
+        {
+          "id": "gallery-1798829261225-3sns4",
+          "image": "",
+          "title": "Image 6"
+        },
+        {
+          "id": "gallery-1798829261576-nlp27",
+          "image": "",
+          "title": "Image 7"
+        },
+        {
+          "id": "gallery-1798829261976-btej2",
+          "image": "",
+          "title": "Image 8"
+        },
+        {
+          "id": "gallery-1798829262349-1zrew",
+          "image": "",
+          "title": "Image 9"
+        },
+        {
+          "id": "gallery-1798829262674-9jdpj",
+          "image": "",
+          "title": "Image 10"
+        }
+      ],
       "viewMoreLabel": "View More",
       "viewMoreUrl": "https://pin.it/3zZe8ku45",
       "client": "",
